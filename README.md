@@ -84,4 +84,4 @@ All exported `.csv` files in the root directory serve as reproducible audit logs
 ## 👤 Author
 
 **Elvis Munyao**  
-GitHub: [@Muielvis](https://github.com/Muielvis
+GitHub: [@Muielvis](https://github.com/Muielvis)
